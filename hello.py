@@ -6,7 +6,7 @@ import os
 
 # 1. Get weather data
 today = datetime.now()
-week_ago = today - timedelta(days=7)
+week_ago = today - timedelta(days=8)
 start_date = week_ago.strftime("%Y-%m-%d")
 end_date = today.strftime("%Y-%m-%d")
 
@@ -47,4 +47,4 @@ df.to_csv('data/paris_weather.csv', index=False)
 
 print(f"Average temperature: {df['avg_temp'].mean():.1f}°C")
 print("Files saved in 'data' folder")
-print("Weather chart saved as 'weather_chart.png'")
+print("Weather chart ")
